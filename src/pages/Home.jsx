@@ -16,7 +16,7 @@ export default function Home({ onNavigate }) {
           <p className="hero-lede">I turn ideas into working, AI-powered products. I design and build them end to end, from the interface people use to the backend and the Docker setup that ships them.</p>
           <div className="hero-actions" style={{ display: 'flex', gap: '12px', justifyContent: 'center', flexWrap: 'wrap' }}>
             <button onClick={() => onNavigate("projects")} className="btn btn-primary">View my work</button>
-            <a href="/cv.pdf" className="btn btn-ghost">Download CV</a>
+            <a href="/Mlizlent_CV.pdf" download="Meroline-Lizlent-CV.pdf" className="btn btn-ghost">Download CV</a>
           </div>
         </div>
       </section>
