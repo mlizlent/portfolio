@@ -102,7 +102,7 @@ const projects = [
     tagline:
       "A platform connecting business brands with influencers for business campaigns.",
     tags: ["Next.js", "Frontend", "Influencer Marketing"],
-    live: null,
+    live: "https://micro-influencer-web.fly.dev/",
     body: [
       "Built the frontend for a micro-influencer platform where business brands connect with influencers to run campaigns.",
       "Designed and implemented brand and influencer onboarding flows, campaign discovery, and collaboration dashboards.",

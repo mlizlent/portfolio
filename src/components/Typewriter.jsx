@@ -1,6 +1,6 @@
 import { useEffect, useState, useRef } from "react";
 
-const ROLES = ["Full-stack Developer", "ML/AI Engineer", "UI/UX Designer"];
+const ROLES = ["Software Engineer", "ML/AI Engineer", "UI/UX Designer"];
 
 export default function Typewriter({ text = ROLES }) {
   const [index, setIndex] = useState(0);
