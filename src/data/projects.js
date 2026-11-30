@@ -124,6 +124,20 @@ const projects = [
       "Designed for accurate, citation-backed responses so users can trace answers back to the original documents.",
     ],
   },
+  {
+    slug: "crownpath",
+    name: "CrownPath",
+    tagline:
+      "A mentorship platform connecting mentees with mentors and enabling structured mentorship requests.",
+    tags: ["Go", "React", "PostgreSQL", "Docker"],
+    live: "https://mentorship-h3wi.onrender.com/",
+    body: [
+      "CrownPath is a mentorship platform that helps mentees discover mentors and request meaningful mentorship relationships through a clear, structured experience.",
+      "The backend is built with Go and exposes the services needed for mentor profiles, mentee discovery, mentorship requests, and relationship management. PostgreSQL provides reliable persistence for users and application data.",
+      "A React frontend gives users an accessible interface for browsing mentors, understanding their expertise, submitting requests, and tracking mentorship interactions from one place.",
+      "The application is containerized with Docker and deployed on Render, demonstrating a complete full-stack build across the frontend, API, database, and production hosting environment.",
+    ],
+  },
 ];
 
 export default projects;
