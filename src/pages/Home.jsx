@@ -12,7 +12,7 @@ export default function Home({ onNavigate }) {
         <div className="hero-inner">
           <span className="badge">Available for opportunities</span>
           <h1>Meroline Lizlent Wasonga, <span style={{ color: "var(--accent)" }}>software engineer specializing in ML/AI engineering.</span></h1>
-          <p className="hero-lede"><Typewriter /></p>
+          <p className="hero-lede typewriter-line"><Typewriter /></p>
           <p className="hero-lede">I turn ideas into working, AI-powered products. I design and build them end to end, from the interface people use to the backend and the Docker setup that ships them.</p>
           <div className="hero-actions" style={{ display: 'flex', gap: '12px', justifyContent: 'center', flexWrap: 'wrap' }}>
             <button onClick={() => onNavigate("projects")} className="btn btn-primary">View my work</button>
